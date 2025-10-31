@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>موقعي الاحترافي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#06b6d4;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --radius:16px;
+      --container:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Tajawal',system-ui,Arial;direction:rtl;background:linear-gradient(180deg,#071026 0%, #071a2a 100%);color:#e6eef6}
+    .wrap{max-width:var(--container);margin:30px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#8b5cf6);display:flex;align-items:center;justify-content:center;font-weight:900}
+    nav a{color:var(--muted);text-decoration:none;margin:0 10px}
+    nav a:hover{color:var(--accent)}.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+.hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:var(--radius);box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+h1{font-size:2.1rem;margin:0 0 8px}
+p.lead{color:var(--muted);margin:0 0 18px}
+.cta{display:inline-block;background:var(--accent);color:#062024;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700}
+
+.features{display:flex;gap:12px;margin-top:18px}
+.feature{background:var(--glass);padding:12px;border-radius:12px;text-align:center;flex:1}
+
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}
+.service{background:var(--card);padding:18px;border-radius:14px}
+.service h3{margin:0 0 8px}
+.portfolio{margin-top:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.thumb{background:linear-gradient(180deg,#092033,#071722);height:140px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+
+form.contact{background:var(--card);padding:18px;border-radius:14px;margin-top:18px}
+input,textarea{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+button{background:var(--accent);border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+
+footer{margin-top:36px;color:var(--muted);text-align:center;padding:18px}
+
+/* responsive */
+@media(max-width:880px){
+  .hero{grid-template-columns:1fr;}
+}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">م</div>
+        <div>
+          <div style="font-weight:800">اسمك / اسم المشروع</div>
+          <div style="font-size:13px;color:var(--muted)">حلول رقمية — تصميم و تطوير مواقع</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">من نحن</a>
+        <a href="#services">الخدمات</a>
+        <a href="#portfolio">أعمالنا</a>
+        <a href="#contact">اتصل بنا</a>
+      </nav>
+    </header><section class="hero">
+  <div class="hero-card">
+    <h1>موقع احترافي يساعد عملك على النمو</h1>
+    <p class="lead">تصميم حديث، واجهات سهلة الاستخدام، وتحسين لأداء محركات البحث — نُحوّل زوارك إلى عملاء.</p>
+    <a class="cta" href="#contact">اطلب عرضًا مجانيًا</a>
+
+    <div class="features">
+      <div class="feature">
+        <div style="font-weight:700">تصميم مخصص</div>
+        <div style="font-size:13px;color:var(--muted)">يتناسب مع هوية علامتك</div>
+      </div>
+      <div class="feature">
+        <div style="font-weight:700">توافق الجوال</div>
+        <div style="font-size:13px;color:var(--muted)">عرض ممتاز على كل الأجهزة</div>
+      </div>
+      <div class="feature">
+        <div style="font-weight:700">دعم مستمر</div>
+        <div style="font-size:13px;color:var(--muted)">تحديثات و صيانة عند الطلب</div>
+      </div>
+    </div>
+
+    <div class="services" id="services">
+      <div class="service">
+        <h3>مواقع تعريفية</h3>
+        <p style="color:var(--muted)">موقع يقدم معلومات عن شركتك وخدماتك بشكل احترافي.</p>
+      </div>
+      <div class="service">
+        <h3>متاجر إلكترونية</h3>
+        <p style="color:var(--muted)">حلول بيع عبر الإنترنت مع بوابات دفع آمنة.</p>
+      </div>
+      <div class="service">
+        <h3>تصميم واجهات</h3>
+        <p style="color:var(--muted)">تصاميم جذابة وUX سهل الاستخدام.</p>
+      </div>
+    </div>
+  </div>
+
+  <aside>
+    <div class="hero-card">
+      <h3>عرض سريع</h3>
+      <p style="color:var(--muted)">باقة البدء من: <strong>2,500 درهم</strong></p>
+      <ul style="color:var(--muted);padding-left:18px;margin-top:8px">
+        <li>تصميم صفحة رئيسية + 4 صفحات داخلية</li>
+        <li>استضافة وتجهيز أولي</li>
+        <li>دعم لمدة 30 يوماً</li>
+      </ul>
+      <a class="cta" href="#contact" style="display:inline-block;margin-top:12px">اطلب الآن</a>
+    </div>
+
+    <div style="margin-top:12px;" class="hero-card">
+      <h4>معلومات سريعة</h4>
+      <p style="color:var(--muted);font-size:14px">سأحتاج: لوجو، نصوص عن المشروع، و صور إن وُجدت.</p>
+    </div>
+  </aside>
+</section>
+
+<section id="portfolio" class="portfolio">
+  <h2>أعمالنا</h2>
+  <div class="grid">
+    <div class="thumb">مشروع 1</div>
+    <div class="thumb">مشروع 2</div>
+    <div class="thumb">مشروع 3</div>
+    <div class="thumb">مشروع 4</div>
+  </div>
+</section>
+
+<section id="about" style="margin-top:28px">
+  <div class="hero-card">
+    <h2>من نحن</h2>
+    <p style="color:var(--muted)">فريق مختص في تصميم وتطوير الحلول الرقمية — نركّز على نتائج قابلة للقياس وتجربة مستخدم راقية.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 style="margin-top:18px">تواصل معنا</h2>
+  <form class="contact" onsubmit="handleSubmit(event)">
+    <input id="name" placeholder="الاسم" required />
+    <input id="email" type="email" placeholder="البريد الإلكتروني" required />
+    <textarea id="message" rows="5" placeholder="رسالتك" required></textarea>
+    <div style="display:flex;gap:8px;justify-content:flex-start">
+      <button type="submit">أرسل الرسالة</button>
+      <a href="mailto:you@example.com" style="align-self:center;color:var(--muted);text-decoration:none">أو أرسل عبر البريد</a>
+    </div>
+    <p id="status" style="color:var(--muted);font-size:13px;margin-top:10px"></p>
+  </form>
+</section>
+
+<footer>
+  © <span id="year"></span> كل الحقوق محفوظة — اسمك/شركتك
+</footer>
+
+  </div>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('status');
+      if(!name || !email || !message){ status.textContent = 'المرجو ملء جميع الحقول.'; return }
+      // هنا يمكنك ربط الفورم بخدمة إرسال حقيقية (مثل: API، Zapier، Formspree)
+      status.textContent = 'تم إرسال رسالتك (هذا مثال محلي — ستحتاج لربط خدمة حقيقية).';
+      // تنظيف الحقول
+      document.getElementById('name').value='';
+      document.getElementById('email').value='';
+      document.getElementById('message').value='';
+    }
+  </script></body>
+</html>
